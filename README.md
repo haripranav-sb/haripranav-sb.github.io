@@ -13,4 +13,4 @@ Plain HTML, CSS, and JavaScript. No build step or third-party runtime dependenci
 - `styles.css`: shared responsive styles
 - `script.js`: decorative mathematical mesh; content and navigation work without JavaScript
 
-Illustrations are conceptual and do not represent experimental data. Project descriptions are based on the supplied resume and public project READMEs; the CAPM credential was supplied in prior conversation. Legacy coursework assets remain available at their existing URLs.
+Illustrations are conceptual and do not represent experimental data. Project descriptions are based on the supplied resume and public project READMEs; the CAPM credential was supplied in prior conversation.
